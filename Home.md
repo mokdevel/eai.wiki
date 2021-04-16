@@ -1,5 +1,5 @@
-# eAI
-Welcome to the eai wiki!
+# Enfusion AI (eAI)
+Welcome to the Enfusion AI wiki!
 
 ## Main pages
 * This

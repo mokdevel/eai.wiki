@@ -1,0 +1,19 @@
+# Loadout
+The loadouts are the AI gear setup including clothes, weapons and loot. You can define 
+* a character specific loadouts (eg. sniper) where gear is always the same
+* a generic random for a whole faction
+
+## Basics
+
+The order of searching for loadouts:
+1) (TBD) From full path under profile. You can define the path to you mod's loadout files "\mymod\loadout.json"
+2) From default eAI config dir under profile "profile\eAI\loadout\*".
+3) Copied from the mod (Scripts/Data/Loadout) to "profile\eAI\loadout\*". Two default loadouts exists: "SoldierLoadout.json" , "PoliceLoadout.json".
+4) Create a dummy loadout (blue clothes) with the given LoadoutFile filename under "profile\eAI\loadout\".
+
+## API
+
+HumanLoadout.Apply(pb_AI, "LoadOut.json");
+
+## Loadout JSON parameters
+

@@ -16,4 +16,6 @@ The order of searching for loadouts before loading:
 HumanLoadout.Apply(pb_AI, "LoadOut.json");
 
 ## Loadout JSON parameters
+- [[Version 1]]: Current Loadout version (001)
+- [[Version 0]]: Used in Beta release of eAI
 

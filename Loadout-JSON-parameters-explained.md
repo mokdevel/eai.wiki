@@ -1,8 +1,8 @@
 Here you can find the basic functionality of the loadout definition. 
 
-    `"Version": [`
-        `1`
-    `],`
+    "Version": [
+        1
+    ],
 
 The version number of the loadout. You should not edit this yourself.
 

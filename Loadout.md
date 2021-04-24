@@ -21,6 +21,8 @@ HumanLoadout.Apply(pb_AI, "LoadOut.json");
 HumanLoadout.Apply(pb_AI, "$profile:myloadouts/BanditLoadout.json");
 
 ## Troubleshooting
+### Where to find details of loadout parameters
+See [[Loadout JSON parameters explained]]
 ### AI spawns with blue clothes
 This is the default loadout.
 ### Version mismatch

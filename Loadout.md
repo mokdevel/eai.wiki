@@ -20,6 +20,12 @@ HumanLoadout.Apply(pb_AI, "LoadOut.json");
 
 HumanLoadout.Apply(pb_AI, "$profile:myloadouts/BanditLoadout.json");
 
+## Troubleshooting
+### AI spawns with blue clothes
+This is the default loadout.
+### Version mismatch
+You may see an error saying that eAI uses newer loadouts than what you have you defined. I will find an updated version with a _fixed, prefix in your loadout directory (SoldierLoadout.json -> SoldierLoadout.json_fixed). In the fixed version, new or added parameters have been added.
+
 ## Loadout versions
 - [[Version 1]]: Current Loadout version (001)
 - [[Version 0]]: Used in Beta release of eAI

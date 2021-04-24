@@ -27,9 +27,25 @@ The version number of the loadout. You should not edit this yourself.
     `"Gloves": [`
         `"SurgicalGloves_Blue"`
     `],`
+
+The clothes for the AI. If there is just one defined, everyone will get the same item. You can add more variety and the selection is done randomly.
+
+Example:
+
+    `"Shirts": [`
+        `"HikingJacket_Blue",`
+        `"HikingJacket_Green"` 
+    `],`
+
+You can also define blanks where the AI will not get any of the items. For example, only 25% of AI will get a belt like this:
+
     `"Misc": [`
+        `"", "", "",`
         `"CivilianBelt"`
     `],`
+
+
+
     `"ClothesHealth": [`
         `10,`
         `100`

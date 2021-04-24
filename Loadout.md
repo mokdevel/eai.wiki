@@ -1,4 +1,3 @@
-# Loadout
 The loadouts are the AI gear setup including clothes, weapons and loot. You can define 
 * a character specific loadouts (eg. sniper) where gear is always the same
 * a generic randomized for a whole faction

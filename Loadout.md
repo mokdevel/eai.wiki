@@ -5,6 +5,8 @@ The loadouts are the AI gear setup including clothes, weapons and loot. You can 
 
 By default, you can find the loadouts under <profile directory>\eAI\Loadout\ .
 
+For details, see [[Loadout JSON parameters explained]]
+
 ## Basics
 
 The order of searching for loadouts before loading:
@@ -19,7 +21,7 @@ HumanLoadout.Apply(pb_AI, "LoadOut.json");
 
 HumanLoadout.Apply(pb_AI, "$profile:myloadouts/BanditLoadout.json");
 
-## Loadout JSON parameters
+## Loadout versions
 - [[Version 1]]: Current Loadout version (001)
 - [[Version 0]]: Used in Beta release of eAI
 

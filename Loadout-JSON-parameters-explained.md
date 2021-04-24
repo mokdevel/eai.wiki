@@ -1,4 +1,5 @@
 Here you can find the basic functionality of the loadout definition. 
+
     `"Version": [`
         `1`
     `],`

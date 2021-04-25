@@ -71,6 +71,9 @@ The weapons are selected in a similar fashion. Having one definition will give t
 
 A weapon chosen from `WeaponRifle` will get a random amount of magazines from one to three. The magazines are chosen from the compatible magazines defined for the weapon. Currently you can not define the exact mag class names.
 
+    "WeaponRifleMag": [
+        "any"
+    ],
     "WeaponRifleMagCount": [
         1,
         3
@@ -89,6 +92,9 @@ As with rifles, you can define the handguns in a similar way. Same logic applies
 
     "WeaponHandgun": [
         "MakarovIJ70"
+    ],
+    "WeaponHandgunMag": [
+        "any"
     ],
     "WeaponHandgunMagCount": [
         1,

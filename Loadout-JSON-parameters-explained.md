@@ -1,4 +1,6 @@
-Here you can find the basic functionality of the loadout definition. 
+Here you can find the basic functionality of the loadout definition. The loadout can have any name as long as it follows the JSON format. Currently two default loadouts exists: `"SoldierLoadout.json"` , `"PoliceLoadout.json"`. Giving AI these, will deploy the defaults from the mod. The files will be available in your default eAI config dir under profile `"profile\eAI\loadout\*"`.
+
+If you define a loadout with a name that does not exist (for example `"MySummerLoadout.json"`), you will find a file with that name under the loadout dir as a template. The AI will be clothed in blue with the loadout shown [[here|https://github.com/mokdevel/eai/wiki/Version-1]].
 
 ## Known issues:
 - `WeaponMelee` is not implemented yet.

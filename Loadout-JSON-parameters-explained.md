@@ -6,7 +6,7 @@ The first parameter is the version number of the loadout. You should not edit th
         1
     ],
 
-You can define the clothes for AI. If there is just one defined, everyone will get the same item. 
+You can define the clothes for AI. If there is just one defined, everyone will get the same item. The item name is a class name defined in DayZ. An (older) reference for class names can be found [[here|https://github.com/CypherMediaGIT/DayZClassNames2020/blob/master/classname2020]] .
 
     "Shirts": [
         "HikingJacket_Blue"

@@ -5,6 +5,7 @@ If you define a loadout with a name that does not exist (for example `"MySummerL
 ## Known issues:
 - `WeaponMelee` is not implemented yet.
 - `BlackList` is not implemented yet.
+- In `WeaponRifleMag` and `WeaponHandgunMag` only "any" is currently supported.
 
 ## Parameters
 
@@ -69,7 +70,7 @@ The weapons are selected in a similar fashion. Having one definition will give t
         "Ruger1022"
     ],
 
-A weapon chosen from `WeaponRifle` will get a random amount of magazines from one to three. The magazines are chosen from the compatible magazines defined for the weapon. Currently you can not define the exact mag class names.
+A weapon chosen from `WeaponRifle` will get a random amount of magazines from one to three. The magazines are chosen from the compatible magazines defined for the weapon. Currently you can not define the exact mag class names and only "any" is supported.
 
     "WeaponRifleMag": [
         "any"

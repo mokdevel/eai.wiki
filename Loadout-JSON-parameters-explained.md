@@ -141,7 +141,7 @@ Loot and LootRandom use the same `LootHealth` parameter.
         100
     ],
 
-(TBD - this feature is planned but not implemented yet) This is a list of items that you want to ban from AI. For example, if you use `"any"` as the class names, you may give AIs a specific item (like optic) that you want to have extra rare in your world. Just add those in to the `BlackList`.
+(TBD - this feature is planned but not implemented yet) `BlackList` is a list of items that you want to ban from AI. For example, if you use `"any"` as the class names, you can deny AIs a specific item (like optic) that you want to have extra rare in your world. Just add those in to the `BlackList`.
 
     "BlackList": [
         "ReservedForFuture"

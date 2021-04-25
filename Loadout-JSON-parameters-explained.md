@@ -1,5 +1,11 @@
 Here you can find the basic functionality of the loadout definition. 
 
+## Known issues:
+- `WeaponMelee` is not implemented yet.
+- `BlackList` is not implemented yet.
+
+## Parameters
+
 The first parameter is the version number of the loadout. You should not edit this yourself.
 
     "Version": [
@@ -44,7 +50,7 @@ You can also define blanks as `""` where the AI will not get any of the items. F
         "CivilianBelt"
     ],
 
-A health parameter consist of minimum health and maximum health in percentage. The below defines the clothes to have random health between 10% and 100% (pristine). 
+A health parameter consist of minimum health and maximum health in percentage. The below defines the clothes to have random health between 10% and 100% (pristine). If you want everything to be pristine, add 100 to both parameters.
 
     "ClothesHealth": [
         10,
@@ -61,14 +67,14 @@ The weapons are selected in a similar fashion. Having one definition will give t
         "Ruger1022"
     ],
 
-A weapon chosen from `WeaponRifle` will get a random amount of magazines from one to three. The magazines are chosen from the compatible magazines defined for the weapon.
+A weapon chosen from `WeaponRifle` will get a random amount of magazines from one to three. The magazines are chosen from the compatible magazines defined for the weapon. Currently you can not define the exact mag class names.
 
     "WeaponRifleMagCount": [
         1,
         3
     ],
 
-Attachments and optics can be defined.
+Attachments and optics can be defined. If you use "any" as the class name and the weapon of choice will get one of the compatible optics/attachments. You can define the optics with the exact class name but in case it's not compatible with the weapon, it will not be added. You can use blanks `""` for rarity. 
 
     "WeaponAttachment": [
         "any"
@@ -76,6 +82,9 @@ Attachments and optics can be defined.
     "WeaponOptic": [
         "any"
     ],
+
+As with rifles, you can define the handguns in a similar way. Same logic applies.
+
     "WeaponHandgun": [
         "MakarovIJ70"
     ],
@@ -93,24 +102,38 @@ Attachments and optics can be defined.
         10,
         100
     ],
+
+Attachment health consist of minimum health and maximum health in percentage. The below defines the attachments to have random health between 10% and 100% (pristine). This is valid for both rifles and handguns.
+
     "AttachmentHealth": [
         10,
         100
     ],
+
+Loot is general items added to every AI inventory. You can add also weapons, specific mags, etc .. generally stuff that you can add to your own inventory. 
+
     "Loot": [
         "SodaCan_Cola"
     ],
+
+LootRandom is general items added to every AI inventory with a LootRandomChance. This is handy if you want to have some rare loot only found from a fraction of AIs. 
+
     "LootRandom": [
         "Screwdriver"
     ],
     "LootRandomChance": [
         30
     ],
+
+Loot and LootRandom use the same `LootHealth` parameter.
+
     "LootHealth": [
         10,
         100
     ],
+
+(TBD - this feature is planned but not implemented yet) This is a list of items that you want to ban from AI. For example, if you use `"any"` as the class names, you may give AIs a specific item (like optic) that you want to have extra rare in your world. Just add those in to the `BlackList`.
+
     "BlackList": [
         "ReservedForFuture"
     ]
-}
